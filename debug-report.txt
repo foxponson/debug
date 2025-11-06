@@ -1,0 +1,18 @@
+HTML 
+
+"changed img name for comedy sake, same w alt"
+
+
+CSS 
+
+backgroundcolr typo instead of backgroundcolor, 
+blk typo instead of black, 
+non typo instead of none
+
+
+JS 
+
+missing box.stlye.backgroundColor, 
+bx typo instead of box,  
+missing === "blue" ? "red" : "blue"
+missing "/images/" in directory, wrong img name
